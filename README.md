@@ -11,7 +11,7 @@
     <img alt="Playwright" src="https://img.shields.io/badge/Playwright-Browser%20Tests-28644D?style=flat-square">
     <img alt="Responsive design" src="https://img.shields.io/badge/Responsive-Keyboard%20%26%20Touch-8D457F?style=flat-square">
   </p>
-  <p><strong><a href="#live-demo">Play GRAVIX</a></strong> · <a href="docs/PORTFOLIO.md">Engineering case study</a></p>
+  <p><strong><a href="[#live-demo](https://gravix-gks.vercel.app/)">Play GRAVIX</a></strong> · <a href="docs/PORTFOLIO.md">Engineering case study</a></p>
 </div>
 
 ## Contents
