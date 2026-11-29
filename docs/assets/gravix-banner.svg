@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">GRAVIX — Gravity Protocol</title>
+  <desc id="desc">A cyan and violet reactor schematic on a dark grid, beside the GRAVIX wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#080c17"/><stop offset=".57" stop-color="#11182a"/><stop offset="1" stop-color="#251536"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#49ede5" stop-opacity=".31"/><stop offset="1" stop-color="#49ede5" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8b9ac0" stroke-opacity=".16"/>
+    </pattern>
+    <linearGradient id="ring"><stop stop-color="#48eadf"/><stop offset="1" stop-color="#d59ef6"/></linearGradient>
+  </defs>
+  <rect width="1400" height="420" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1398" height="418" rx="17" fill="none" stroke="#495373"/>
+  <rect x="54" y="27" width="1292" height="366" fill="url(#grid)"/>
+  <ellipse cx="1056" cy="209" rx="315" ry="205" fill="url(#light)"/>
+  <path d="M52 83V52h35m1261 31V52h-35M52 338v31h35m1261-31v31h-35" fill="none" stroke="#5a9ba8" stroke-width="2"/>
+  <g transform="translate(1055 211)" fill="none">
+    <circle r="177" stroke="#ac91f7" stroke-opacity=".32"/>
+    <circle r="161" stroke="url(#ring)" stroke-width="3" stroke-dasharray="140 32 40 24"/>
+    <circle r="141" stroke="#649bce" stroke-dasharray="4 8"/>
+    <circle r="121" stroke="#75f4e8" stroke-opacity=".73"/>
+    <path d="M-196 0h49m294 0h49M0-196v49m0 294v49" stroke="#a0e9f1" stroke-opacity=".6"/>
+    <path d="M0-94 94 0 0 94-94 0Z" fill="#305472" fill-opacity=".8" stroke="url(#ring)" stroke-width="3"/>
+    <path d="M0-63 63 0 0 63-63 0Z" fill="#8effe0" fill-opacity=".16" stroke="#a8ffec"/>
+    <path d="m-33-16 33 19 33-19v29L0 32l-33-19Z" fill="#a2ffe9"/>
+    <path d="m-18 32 18 10 18-10v9L0 51-18 41Z" fill="#7cf5df"/>
+  </g>
+  <circle cx="117" cy="120" r="5" fill="#4eefe1"/>
+  <text x="137" y="126" fill="#b9c8e0" font-family="monospace" font-size="17" letter-spacing="5">GRAVITY PROTOCOL</text>
+  <text x="107" y="258" font-family="Arial, sans-serif" font-size="129" font-weight="900" font-style="italic" letter-spacing="-8" fill="#f1f6ff">GRAV<tspan fill="#42eee0">IX</tspan></text>
+  <path d="M111 292h510" stroke="#7184aa" stroke-opacity=".62"/>
+  <text x="111" y="329" fill="#b6c7de" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">DETERMINISTIC PUZZLES · REAL-TIME GRAVITY</text>
+</svg>

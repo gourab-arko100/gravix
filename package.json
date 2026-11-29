@@ -1,0 +1,38 @@
+{
+  "name": "gravix",
+  "version": "1.0.0",
+  "description": "GRAVIX Gravity Protocol puzzle platformer",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "private": true,
+  "dependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "framer-motion": "12.43.0",
+    "lucide-react": "1.84.0",
+    "next": "16.4.6",
+    "phaser": "3.90.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
